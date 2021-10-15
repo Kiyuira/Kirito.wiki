@@ -87,3 +87,5 @@ Money for users</td>
 
 
 #Gantt chart
+
+[Gantt chart no.18](https://we.tl/t-UYne5vTm80)
